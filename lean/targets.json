@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "d6d5cdb5ed905e716aacc246ca136529d8f2ae306e9ad1c880589612c8122e84",
-      "source": {
-        "revision": "2d0d83ba05ec5a329dcb647144d186b5cdcbc3a8",
-        "path": "README.md",
-        "sha256": "ac705d798bcfa15c4376c278cd361a005d336d3b16613498d56a35e533ceddd9",
-        "authors": [
-          "Francesco Carli",
-          "Dario Melegari",
-          "Paolo Solinas"
-        ],
-        "locator": "Page 12, Appendix A, subsection 4, Maximal violation paragraph",
-        "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy."
-      },
       "reading": {
         "en": {
           "statement": "Under the stated qubit assumptions and A, B and D, maximal violation $v=1/4$ forces every one of the eight string probabilities to be $1/8$ and the min-entropy to be three bits.",
@@ -37,7 +23,45 @@
           "title": "最大 NSIT 违背时的均匀字符串和三比特熵",
           "value": "将原文给出的数学结论及其有限维模型写成精确可核验的命题。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The conclusion is required at the maximal physical violation, with arbitrary admissible initial state and measurement parameters satisfying the NSIT constraints.",
+        "correspondence": {
+          "conclusion": "Under the stated qubit assumptions and A, B and D, maximal violation $v=1/4$ forces every one of the eight string probabilities to be $1/8$ and the min-entropy to be three bits.",
+          "correspondence": "The appendix absorbs a rotation into the final effect. Its unit direction is the transposed second Bloch rotation applied to the z axis, and every unit direction has such a rotation. The positive and negative final effects have the stated bias and visibility. An unnormalized branch with trace and Bloch vector updates under the first two projectors by the corresponding signed z component. This exactly yields the scalar probabilities in Lemma A.1. The three vanishing NSIT conditions compare their actual marginalized distributions. The omitted middle measurement defines the fourth discrepancy as the largest absolute change over its four outcomes. All this is the original model, including mixed and pure initial states. The maximal-violation paragraph proves uniformity of all eight string probabilities and the three-bit entropy. The target verifies both assertions for every physically valid experiment meeting the hypotheses.",
+          "definitions": "A qubit initially has a real three-dimensional Bloch vector of norm at most one. Its first rotation is a real orthogonal three-by-three matrix of determinant one. The last measurement after the second rotation is described by a unit readout vector, a real bias and a nonnegative visibility with sum of absolute bias and visibility at most one. The first two measurements are ideal projective measurements in the z direction. All outcomes are binary, with Bool true representing the positive sign. The state is uncorrelated with other systems and induction is implemented by the sequential Born-rule probabilities.",
+          "hypotheses": "A qubit initially has a real three-dimensional Bloch vector of norm at most one. Its first rotation is a real orthogonal three-by-three matrix of determinant one. The last measurement after the second rotation is described by a unit readout vector, a real bias and a nonnegative visibility with sum of absolute bias and visibility at most one. The first two measurements are ideal projective measurements in the z direction. All outcomes are binary, with Bool true representing the positive sign. The state is uncorrelated with other systems and induction is implemented by the sequential Born-rule probabilities.",
+          "reviewer": "site-review-FpORGvA0ysJ7W6-f_1TVTvHJxY9avqeTzN_ioE-lAQw",
+          "scope": "Page 12, Appendix A, subsection 4, Maximal violation paragraph",
+          "source_statement": "Under the stated qubit assumptions and A, B and D, maximal violation $v=1/4$ forces every one of the eight string probabilities to be $1/8$ and the min-entropy to be three bits."
+        },
+        "dependencies": "Mathlib finite real matrices, finite sums, absolute values, square roots and logarithms. All six outcome-protocol formulas and the stated scalar optimization are independently proved in Lean.",
+        "domains": "A qubit initially has a real three-dimensional Bloch vector of norm at most one. Its first rotation is a real orthogonal three-by-three matrix of determinant one. The last measurement after the second rotation is described by a unit readout vector, a real bias and a nonnegative visibility with sum of absolute bias and visibility at most one. The first two measurements are ideal projective measurements in the z direction. All outcomes are binary, with Bool true representing the positive sign. The state is uncorrelated with other systems and induction is implemented by the sequential Born-rule probabilities.",
+        "evidence": {
+          "audit_sha256": "bd47538e7657137edec6b791d3c481d361e98e1dcb102ed56268b828ec390606",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9595fc0fce5c1841b537f6199ddc33e7c42a05c95184bae66a43f242120b5d7c"
+        },
+        "nonvacuity": "The initially maximally mixed qubit with two equal quarter-turn rotations about the y axis and a final projective measurement realizes the maximal positive violation.",
+        "preparer": "site-publication-2d0d83ba05ec5a329dcb647144d186b5cdcbc3a8",
+        "reviewer": "site-review-FpORGvA0ysJ7W6-f_1TVTvHJxY9avqeTzN_ioE-lAQw",
+        "source_sha256": "ac705d798bcfa15c4376c278cd361a005d336d3b16613498d56a35e533ceddd9",
+        "target_digest": "d6d5cdb5ed905e716aacc246ca136529d8f2ae306e9ad1c880589612c8122e84"
+      },
+      "source": {
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 12, Appendix A, subsection 4, Maximal violation paragraph",
+        "path": "README.md",
+        "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy.",
+        "revision": "2d0d83ba05ec5a329dcb647144d186b5cdcbc3a8",
+        "sha256": "ac705d798bcfa15c4376c278cd361a005d336d3b16613498d56a35e533ceddd9"
+      },
+      "state": "ready",
+      "target_digest": "d6d5cdb5ed905e716aacc246ca136529d8f2ae306e9ad1c880589612c8122e84"
     }
   }
 }
