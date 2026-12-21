@@ -9,5 +9,35 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-214146-F812-ThreeTimeMaximalViolationUniform",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d6d5cdb5ed905e716aacc246ca136529d8f2ae306e9ad1c880589612c8122e84",
+      "source": {
+        "revision": "2d0d83ba05ec5a329dcb647144d186b5cdcbc3a8",
+        "path": "README.md",
+        "sha256": "ac705d798bcfa15c4376c278cd361a005d336d3b16613498d56a35e533ceddd9",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 12, Appendix A, subsection 4, Maximal violation paragraph",
+        "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy."
+      },
+      "reading": {
+        "en": {
+          "statement": "Under the stated qubit assumptions and A, B and D, maximal violation $v=1/4$ forces every one of the eight string probabilities to be $1/8$ and the min-entropy to be three bits.",
+          "title": "Uniform strings and three bits at the maximal NSIT violation",
+          "value": "The maximal-violation paragraph proves uniformity of all eight string probabilities and the three-bit entropy. The target verifies both assertions for every physically valid experiment meeting the hypotheses."
+        },
+        "zh": {
+          "statement": "在原文量子比特假设与 A、B、D 下，最大违背 $v=1/4$ 迫使八个字符串的概率均为 $1/8$、最小熵为三比特。",
+          "title": "最大 NSIT 违背时的均匀字符串和三比特熵",
+          "value": "将原文给出的数学结论及其有限维模型写成精确可核验的命题。"
+        }
+      }
+    }
+  }
 }
