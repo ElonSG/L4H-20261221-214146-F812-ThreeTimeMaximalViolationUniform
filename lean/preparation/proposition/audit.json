@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The transverse product must be one, forcing both longitudinal coordinates to vanish.",
+      "clause": "threeTimeMaximalViolationUniform",
+      "conclusion": "Every probability is exactly one eighth and the entropy is exactly three.",
+      "definitions": "The minimum entropy is the negative base two logarithm of the largest probability.",
+      "dependencies": "Visibility must equal one, eliminating the bias. The Markov product has three equal half factors.",
+      "hypotheses": "The fixed violation of one quarter implies the positive premise of Lemma A.2.",
+      "nonvacuity": "A mixed input and equal quarter turns give exactly this endpoint.",
+      "quantifiers": "The result applies to every maximal experiment and every Boolean string separately.",
+      "scope_and_credit": "The maximal violation paragraph on page twelve makes this endpoint assertion explicitly.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9595fc0fce5c1841b537f6199ddc33e7c42a05c95184bae66a43f242120b5d7c",
+  "repository": "lean4human/L4H-20261221-214146-F812-ThreeTimeMaximalViolationUniform",
+  "reviewer_operation": "site-review-FpORGvA0ysJ7W6-f_1TVTvHJxY9avqeTzN_ioE-lAQw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The minimum entropy is the negative base two logarithm of the largest probability. The fixed violation of one quarter implies the positive premise of Lemma A.2. Every probability is exactly one eighth and the entropy is exactly three. Visibility must equal one, eliminating the bias. The Markov product has three equal half factors.",
+  "source_digest": "ac705d798bcfa15c4376c278cd361a005d336d3b16613498d56a35e533ceddd9",
+  "target_id": "proposition"
+}
